@@ -1,0 +1,88 @@
+:root {
+  --text: #002b36;
+  --muted: #586e75;
+  --line: #d9d3c3;
+  --bg: #fdf6e3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2rem;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.4rem;
+  font-weight: 400;
+}
+
+.meta {
+  color: #2aa198;
+  margin-top: 0.2rem;
+}
+
+.back,
+.pages span,
+.list p,
+.bio p {
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.links a,
+.pages a,
+.back a,
+.list a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.pages {
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.pages p {
+  margin: 0 0 0.6rem;
+}
+
+.pages a {
+  margin-right: 0.4rem;
+}
+
+.list article + article {
+  margin-top: 1.2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding-top: 2rem;
+  }
+
+  .links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

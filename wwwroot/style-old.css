@@ -170,14 +170,14 @@ a.btn {
 
 .socials {
 	display: flex;
-	justify-content: space-between;
+	justify-content: start;
 	max-width: 50em;
 	margin: 80px auto;
 }
 
 .socials a {
 	display: flex;
-	width: 7em;
+	width: auto;
 	align-items: center;
 	justify-content: center;
 	margin: 0;
